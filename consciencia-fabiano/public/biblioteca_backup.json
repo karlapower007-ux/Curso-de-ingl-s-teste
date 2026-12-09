@@ -1,7 +1,7 @@
 {
   "version": 2,
   "format": "fns-rag-static-backup-v2-sharded",
-  "generated_at": "2026-12-08T09:40:16.024Z",
+  "generated_at": "2026-12-09T09:21:28.519Z",
   "total_records": 14820,
   "total_vectors": 0,
   "expected_embeddings": 25199,
